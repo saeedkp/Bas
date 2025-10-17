@@ -1,0 +1,103 @@
+/* Tailwind v4 */
+@import "tailwindcss";
+
+
+/* ---------------- Base (v4 friendly) ---------------- */
+@layer base {
+  html, body { scroll-behavior: smooth; }
+  body { direction: rtl; }
+
+  /* فونت پوفک — فایل‌ها را در public/fonts/pofak قرار بده */
+  @font-face{
+    font-family:"Pofak";
+    src:url("/fonts/pofak/(@font1403)POFAK-THIN.TTF") format("truetype");
+    font-weight:100; font-style:normal; font-display:swap;
+  }
+  @font-face{
+    font-family:"Pofak";
+    src:url("/fonts/pofak/(@font1403)POFAK-ULTRALIGHT.TTF") format("truetype");
+    font-weight:200; font-style:normal; font-display:swap;
+  }
+  @font-face{
+    font-family:"Pofak";
+    src:url("/fonts/pofak/(@font1403)POFAK-LIGHT.TTF") format("truetype");
+    font-weight:300; font-style:normal; font-display:swap;
+  }
+  @font-face{
+    font-family:"Pofak";
+    src:url("/fonts/pofak/(@font1403)POFAK-REGULAR (1).TTF") format("truetype");
+    font-weight:400; font-style:normal; font-display:swap;
+  }
+  @font-face{
+    font-family:"Pofak";
+    src:url("/fonts/pofak/(@font1403)POFAK-MEDIUM.TTF") format("truetype");
+    font-weight:500; font-style:normal; font-display:swap;
+  }
+  @font-face{
+    font-family:"Pofak";
+    src:url("/fonts/pofak/(@font1403)POFAK-DEMIBOLD.TTF") format("truetype");
+    font-weight:600; font-style:normal; font-display:swap;
+  }
+  @font-face{
+    font-family:"Pofak";
+    src:url("/fonts/pofak/(@font1403)POFAK-EXTRABOLD.TTF") format("truetype");
+    font-weight:800; font-style:normal; font-display:swap;
+  }
+  @font-face{
+    font-family:"Pofak";
+    src:url("/fonts/pofak/(@font1403)POFAK-BLACK.TTF") format("truetype");
+    font-weight:900; font-style:normal; font-display:swap;
+  }
+
+  :root{ --safe: 88rem; }
+
+  /* فونت دیفالت پروژه */
+  .font-pofak { font-family: "Pofak", system-ui, sans-serif; }
+}
+
+
+/* ---------------- Utilities (v4: فقط همین لایه و @import لازم است) ---------------- */
+@layer utilities {
+
+    .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  /* رنگ‌های پروژه */
+  .bg-charcoal{ background-color:#2C2C2C }
+  .text-charcoal{ color:#2C2C2C }
+  .bg-ceramic{ background-color:#F8F8F7 }
+  .text-ceramic{ color:#F8F8F7 }
+  .bg-brass{ background-color:#C9A24A }
+  .text-brass{ color:#C9A24A }
+  .bg-terra{ background-color:#D97B4E }
+  .text-terra{ color:#D97B4E }
+  .bg-medblue{ background-color:#2E5A88 }
+  .text-medblue{ color:#2E5A88 }
+  .bg-olive{ background-color:#6C7A4C }
+  .text-olive{ color:#6C7A4C }
+
+  /* خنثی */
+  .bg-g300{ background-color:#E6E6E6 }
+  .text-g300{ color:#E6E6E6 }
+  .bg-g500{ background-color:#A0A0A0 }
+  .text-g500{ color:#A0A0A0 }
+  .bg-g700{ background-color:#4B4B4B }
+  .text-g700{ color:#4B4B4B }
+
+  /* سایه‌ها */
+  .shadow-soft{ box-shadow:0 8px 28px rgba(0,0,0,.08) }
+  .shadow-brass{ box-shadow:0 6px 20px rgba(201,162,74,.25) }
+
+  /* کانتینر امن */
+  .container-safe{ max-width:var(--safe); margin-inline:auto; padding-inline:1rem }
+
+  /* اسکرول‌بار مخفی */
+  .no-scrollbar::-webkit-scrollbar { display:none; }
+  .no-scrollbar { -ms-overflow-style:none; scrollbar-width:none; }
+
+}
